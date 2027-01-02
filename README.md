@@ -1,3 +1,5 @@
+> **Upstream Provenance & License Notice**: Original author: **xiaoyangyyy (GitHub)**; original source: https://github.com/xiaoyangyyy/scientific-data-catalog; original license: **No License Specified (All Rights Reserved / LICENSE=NONE)**. Processing by Open Data Benchmarks: converted source files into columnar ZSTD Parquet / UTF-8 CSV and added schema documentation. No ownership is claimed; the original upstream license governs all use and redistribution.
+
 # Scientific Data Papers & Open Repository Links Catalog (9,300+ Articles)
 
 > Structured catalog of Nature Scientific Data articles with direct open dataset repository URLs grouped by research field — ZSTD Parquet.
